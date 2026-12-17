@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="sk">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>Kluknava · Simulátor kuriéra</title>
+    <link rel="stylesheet" href="styles/hud.css" />
+  </head>
+  <body>
+    <div id="game">
+      <canvas id="world"></canvas>
+      <div id="fx"></div>
+      <div class="row" id="brand">
+        <div class="mark" data-ico="logo"></div>
+        <div>
+          <h1>Kluknava</h1>
+          <div class="eyebrow">Simulátor kuriéra</div>
+        </div>
+      </div>
+      <div class="row" id="tools">
+        <div class="glass wallet row">
+          <span data-ico="box"></span><span id="count">0</span><i></i
+          ><span class="lime" data-ico="wallet"></span><span id="cash">0,00 €</span>
+        </div>
+        <button
+          class="glass"
+          id="cycle"
+          title="Prepnúť deň a noc (N)"
+          aria-label="Prepnúť deň a noc"
+        ></button>
+        <button class="glass" id="lamps" title="Svetlá (L)" aria-label="Stretávacie svetlá"></button>
+        <button class="glass" id="cambtn" title="Kamera (C)" data-ico="cam"></button>
+        <button class="glass" id="sound" title="Zvuk (V)" data-ico="mute"></button>
+        <button class="glass" id="fullbtn" title="Celá obrazovka (F)" data-ico="full"></button>
+        <button class="glass" id="pause" title="Pauza a nastavenia (Esc)" data-ico="pause"></button>
+      </div>
+      <div class="glass" id="nav" hidden></div>
+      <button class="glass" id="mini" title="Mapa obce (M)">
+        <canvas id="minimap" width="600" height="422"></canvas>
+        <div class="row status">
+          <span class="lime" data-ico="pin"></span><span id="street">Kluknava</span><kbd>M</kbd>
+        </div>
+      </button>
+      <div id="drive">
+        <div class="row" id="speedline">
+          <span id="speed">0</span>
+          <div class="col"><span id="gear">P</span><span class="unit">km/h</span></div>
+        </div>
+        <div id="rpm"></div>
+        <div class="tach"><span id="rev">805 ot/min</span><span id="trans">DSG 7</span></div>
+        <div class="eyebrow">Škoda Octavia Combi</div>
+      </div>
+      <div class="row" id="keys">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Jazda</span
+        ><span><kbd>Medzera</kbd> Brzda</span><span><kbd>N</kbd> Deň / noc</span
+        ><span><kbd>L</kbd> Svetlá</span><span><kbd>C</kbd> Kamera</span>
+      </div>
+      <div class="row" id="beacon" hidden></div>
+      <section id="dispatch" class="glass" hidden></section>
+      <button class="glass" id="reopen" hidden></button><button class="glass" id="action" hidden></button>
+      <div class="glass" id="toast" hidden></div>
+      <div id="touch">
+        <div class="row">
+          <button data-key="KeyA" data-ico="left"></button><button data-key="KeyD" data-ico="right"></button>
+        </div>
+        <div class="row">
+          <button class="hand" data-key="Space" data-ico="brake"></button
+          ><button data-key="KeyS" data-ico="down"></button><button data-key="KeyW" data-ico="up"></button>
+        </div>
+      </div>
+    </div>
+    <div id="dialog" hidden><div class="glass" id="modal" role="dialog" aria-modal="true"></div></div>
+    <div id="loader">
+      <div class="mark" data-ico="logo"></div>
+      <h1>Kluknava</h1>
+      <div class="eyebrow muted" id="loadtext">Načítavam obec</div>
+      <div id="loadbar"><i></i></div>
+    </div>
+    <script src="js/boot.js"></script>
+  </body>
+</html>
