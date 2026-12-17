@@ -1,0 +1,8 @@
+Model Information:
+* title:	Škoda Octavia Combi (2024)
+* source:	https://sketchfab.com/3d-models/skoda-octavia-combi-2024-7cb03cce4c3c4bb2bda5eb2824ad0a84
+* author:	geyges (https://sketchfab.com/geyges)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

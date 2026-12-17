@@ -1,0 +1,10 @@
+Engine loops / Upravené zvukové slučky
+CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+engine_idle.wav – mhad
+https://freesound.org/people/mhad/sounds/390788/
+Driving car- interior.wav – devy32
+https://freesound.org/people/devy32/sounds/439252/
+
+Short excerpts converted to mono, resampled, filtered, looped with a phase-matched
+crossfade, and blended with procedural sound. These are generic car recordings.
+The audio is not a recording of this exact Octavia.
